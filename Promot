@@ -1,0 +1,34 @@
+@CharlieHelps 
+Buatkan akun script full kode & full stack sebuah bot telegram auto order berbasis nodejs yang dijalankan pada lingkungan termux Android 2025 
+Bot ini dibangun secara khusus dan full development secara profesional dan bagus serta menarik dan berbeda dari bot pada umumnya!
+
+Berikut penjelasan alur kerjanya 
+
+1. Log detail pada termux yang interaktif profesional dan full emoji dengan warna yang menarik tujuannya supaya mudah dibaca 
+2. Ada 3 bot yang berbeda namun tetap terhubung satu sama lain, contoh 1 bot utama, 2 bot untuk notifikasi pembelian user maupun promo, dan 3 bot untuk chat live user dengan admin dan semuanya dapat di set up secara manual maupun otomatis pada bot telegram utama, serta log pada chanel mengenai update dari respon bot seperti id pengguna yang chat dan notifikasi pembelian ataupun update dari website nya notifikasinya semua ditampilkan pada log chanel yang nantinya akan diset secara manual dan bisa juga otomatis ataupun menambah chanel baru untuk log baru.
+3. Seluruh fitur dibuat dengan button inline keyboard lengkap dengan callback navigasi kembali disetiap aksi untuk memudahkan pengguna
+4. Setiap pertama kali user mengklik maka secara otomatis bot harus menyimpan kredensial mengenai user tersebut untuk membedakan setiap user seperti id ataupun yang lainnya, tujuannya adalah untuk setiap user memiliki saldo yang berbeda karena nantinya akan menggunakan real money pada bot.
+5. Semua submenu pada bot harus profesional lengkap dengan emoji dan penjelasan mengenai fiturnya bisa juga di custom semuanya oleh admin untuk menyesuaikan dengan lebih baik.
+
+FITUR PADA USER YANG HARUS TERSEDIA PADA BOT 
+1. Order-menampilkan list produk-list produk sesuai dengan yang dipilih oleh user
+2. Top up saldo-pilih nominal atau ketik manual minimal top up 5k-bayar melalui admin atau otomatis melalui payment gateway 
+3. History-menampilkan list history lengkap dengan detail seperti tanggal, metode payment, jenis produk dll bisa juga difilter dengan tanggal 
+4. Chat dengan cs-menampilkan bot untuk live chat-terhubung dengan admin secara live chat
+
+FITUR PADA ADMIN YANG HARUS TERSEDIA PADA BOT
+1. Add produk (menggunakan api dari penyedia produk ataupun secara manual oleh admin dan harus bisa mengkategorikan produknya sesuai dengan kategorinya, jika menggunakan api maka bot harus bisa menampilkan semua produk yang ada sebelum di tambahkan pada bot supaya dapat dipilih produknya oleh admin baru di publikasikan produknya)
+2. Set keuntungan (untuk mengset keuntungan dari harga produk contoh 5% dari harga produk aslinya dan harus diterapkan ke seluruh produk yang telah ditambahkan dan di publikasikan kepada user secara otomatis ketika telah diset)
+3. Konfigurasi (Set Api produk dari penyedia- Set payment gateway - set payment manual - set chanel log - kategorikan produk)
+4. Promosi (bot otomatis mengirimkan promosi secara massal entah itu sebuah produk ataupun teks/gambar/link dll ke seluruh user yang telah terdaftar pada bot melalui bot notifikasi) 
+
+PADA BOT 2 NOTIFIKASI 
+Bot ini berfungsi untuk memberikan informasi seperti penurunan harga produk, kenaikan harga produk, maintenance, penambahan produk baru, dan yang lain sebagainya kepada user secara live, dan pada ADMIN bot 2 notifikasi ini berfungsi sebagai notifikasi mengenai user baru yang terdaftar, membeki produk, ataupun melakukan transaksi, user meminta chat live
+
+PADA BOT 3 CHAT LIVE 
+fungsi dari bot ini adalah ketika user meminta chat live kepada admin lalu admin telah mengacc/mengkonfirmasi untum chat live maka bot memberikan izin untuk user mengirimkan pesan melalui bot 3 ke admin dan admin bisa mengirim pesan ke user melalui bot 3 juga.
+
+BUAT SCRIPT INI SECARA NYATA TANPA ADA DUMMY!! 
+Jangan gunakan sqlite3 karena susah di install pada termux dan gunakan package yang telah support pada termux android 2025 
+Pastikan bot dapat memberikan informasi dan saran secara cerdas dan yang jelas mengenai hal yang perlu diperbaiki apabila ada error ataupun bug.
+Setiap file dibuat secara kelompok antar fungsu untuk memudahkan perbaikan dikemudian hari 
